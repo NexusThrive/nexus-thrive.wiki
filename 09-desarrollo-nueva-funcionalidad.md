@@ -97,8 +97,8 @@ existen.
 
 ### Paso 5 · La pantalla
 
-Antes de dibujarla: [DESIGN.md](https://github.com/NexusThrive/nexus-thrive/blob/main/DESIGN.md) y
-[interaction-patterns.md](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/design/interaction-patterns.md) para elegir
+Antes de dibujarla: [DESIGN.md](https://github.com/NexusThrive/nexus-thrive/blob/main/packages/brand/docs/03-sistema/DESIGN.md) y
+[interaction-patterns.md](https://github.com/NexusThrive/nexus-thrive/blob/main/packages/brand/docs/04-patrones/interaction-patterns.md) para elegir
 diálogo, panel lateral, ventana flotante, página o en línea, y los
 componentes compartidos (`FormDialog`/`FormDrawer`, `ConfirmDialog`, `Field`,
 `ContextHelp`, `EmptyState`, `LoadingState`).
@@ -181,7 +181,7 @@ durante el despliegue.
 - [ ] Si cambió el contrato: migración + SQL de producción + `00-ORDEN.md`;
       tabla nueva con FK a `Tenant` y `@@rls`.
 - [ ] Probado en `pnpm dev` con un rol que puede y uno que no.
-- [ ] Si hay interfaz: la [lista de calidad](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/design/quality-checklist.md)
+- [ ] Si hay interfaz: la [lista de calidad](https://github.com/NexusThrive/nexus-thrive/blob/main/packages/brand/docs/05-calidad/quality-checklist.md)
       está copiada y marcada en el PR.
 
 

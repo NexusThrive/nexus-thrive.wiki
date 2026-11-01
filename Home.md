@@ -15,8 +15,9 @@ Manual vigente de **cómo funciona Nexus hoy**. Si algo aquí contradice al cód
 | Añadir una funcionalidad | [09 · Desarrollo](09-desarrollo) |
 | Escribir o ejecutar pruebas | [10 · Pruebas](10-pruebas-y-calidad) |
 | Consultar un término | [11 · Glosario](11-glosario) |
+| Diseño, marca y sistema de diseño | [Diseño operativo (`packages/brand`)](https://github.com/NexusThrive/nexus-thrive/blob/main/packages/brand/README.md) |
 
-Decisiones técnicas: [`docs/decisions/`](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/decisions/README.md). Historial y auditorías: [`docs/internal/historico/`](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/internal/historico/README.md). Marca y diseño: [`DESIGN.md`](https://github.com/NexusThrive/nexus-thrive/blob/main/DESIGN.md) (se reorganizan aparte).
+Decisiones técnicas: [`docs/decisions/`](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/decisions/README.md). Historial y auditorías: [`docs/internal/historico/`](https://github.com/NexusThrive/nexus-thrive/blob/main/docs/internal/historico/README.md). Marca y diseño: [`packages/brand`](https://github.com/NexusThrive/nexus-thrive/blob/main/packages/brand/README.md).
 
 
 ---
